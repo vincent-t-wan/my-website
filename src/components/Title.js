@@ -27,8 +27,9 @@ const Title = () => {
         />
       </div>
       <div className="greetingsub">
-        <p>A developer, tech enthusiast, and math enjoyer</p>
+        <p>Full-stack developer, AI enthusiast, and math enjoyer</p>
         <h6>Scroll down to learn more about me!</h6>
+        <br />
         <a href={NAV_LINKS.ABOUT}>
           <p className="arrow-container">
             <i className="arrow down"></i>

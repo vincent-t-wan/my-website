@@ -4,8 +4,20 @@
 
 import Linear from "./components/resources/linear.pdf";
 import Survey from "./components/resources/survey.pdf";
+import MHI from "./components/resources/mhi.pdf";
 
 export const projectdata = [
+    {
+      id: 1,
+      title: "MHI-Based Human Activity Classification",
+      tools: "Python",
+      description:
+        ["Developed an end-to-end computer vision pipeline for online human activity recognition on the KTH Actions dataset, implementing Motion History Images (MHIs), Motion Energy Images (MEIs), and moment-based feature extraction to represent spatial and temporal motion patterns.",
+          "Evaluated unscaled central, scaled central, and Hu moment descriptors using an RBF-kernel SVM, achieving 91.67% test accuracy with the best model."],
+      image: "/assets/mhi.png",
+      pdf: MHI,
+      key: 'mhi',
+    },
     {
       id: 1,
       title: "AI-Generated vs. Real News Game",

@@ -88,13 +88,13 @@ export default function About() {
                 <span>Cumulative Average: 93.05%</span>
               </AboutCategory>
               <AboutCategory icon={<FaBriefcase size="30px" />} className="Internships">
-                <span>Currently an SWE at Dayforce!</span>
+                <span>Full-stack Software Developer at Dayforce, focusing on AI systems and workflows</span>
               </AboutCategory>
               <AboutCategory icon={<FaCode size="30px" />} className="Skills">
-                <span>My technical skillset lies in fullstack development, with 3+ years of work experience in React, JavaScript/TypeScript, C#/.NET, and SQL.</span>
+                <span>4+ years of work experience building enterprise applications using React, JavaScript/TypeScript, C#/.NET, and SQL</span>
               </AboutCategory>
               <AboutCategory icon={<FaGamepad size="30px" />} className="Hobbies">
-                <span>My interests lie in AI/ML and data science. Outside of coding, I enjoy rock climbing, video games, mathematics, travelling, and cooking!</span>
+                <span>AI/ML, math, data science, rock climbing, cooking, video games, and travelling</span>
               </AboutCategory>
             </div>
             <div className="AboutSecButtons">
